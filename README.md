@@ -17,9 +17,16 @@ but it comes with:
 - stamina
 - double jump
 - wall(?) jump
+<img width="717" height="437" alt="image" src="https://github.com/user-attachments/assets/932a6c50-76a4-4b80-bb4f-dd1fa55343f8" />
 
 ## How to set-up?
 Download Algodoo, then open the .phz file of your choice!
 
 ## How to play?
 Use WASD or arrows, it comes with double jump and camera movement
+
+##AI:
+None, algodoo doesnt even have AI either lol
+
+Credits to Erikfasset for some code snippets from https://docs.google.com/document/d/1-c_89ZUqFE_dXHDx_HwIk2VE9Vjo9w12AO_MsEiMrY4/edit?tab=t.3rzx51p4t2z#heading=h.u7xvpl95rn72
+
